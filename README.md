@@ -1,4 +1,4 @@
-# Real Demand Estimation
+# RDE
 
 Tested with Python 3.9.13, NumPy 1.21.5, and SciPy 1.7.3.
 
